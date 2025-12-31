@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Billi + suar ❤️</title>
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+}
+.box{
+  background: rgba(0,0,0,0.45);
+  padding:25px;
+  border-radius:20px;
+  width:90%;
+  max-width:420px;
+  text-align:center;
+}
+img{
+  width:100%;
+  border-radius:15px;
+  margin-top:15px;
+}
+button{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:#ff3f6c;
+  color:white;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+<div class="box" id="box">
+  <h2>Aap yaha tak aa gaye… ❤️</h2>
+  <p>iska matlab<br>aap meri ho hai naa hn hn pta hai meko sb</p>
+  <button onclick="next()">Next →</button>
+</div>
+
+<script>
+let step = 0;
+
+const pages = [
+`<h2>Main zyada bolta nahi…</h2>
+<p>par jab bolta hoon<br>sirf aapke liye ❤️</p>`,
+
+`<h2>Happy New Year bby  🎉</h2>
+<p>billi meri<br>is saal hi nahi har saal bas aap hi chahiye</p>
+<img src="pic1.jpg">`,
+
+`<h2>Dekho na suar…</h2>
+<p>aap jab haste ho<br>sab sahi lagta hai to gussa nahi hua kro</p>
+<img src="pic2.jpg">`,
+
+`<h2>Main perfect nahi hoon…</h2>
+<p>par aapse pyar<br>bahut real hai 🥹</p>
+<img src="pic3.jpg">`,
+
+`<h2>Bas itna hi…</h2>
+<p>is naye saal me bhi<br>aap mere saath raho or ane wale har saal sath hi rho ❤️</p>`
+];
+
+function next(){
+  step++;
+  if(step < pages.length){
+    document.getElementById("box").innerHTML =
+      pages[step] + '<button onclick="next()">Next →</button>';
+  } else {
+    document.getElementById("box").innerHTML =
+      "<h2>Always meri billi 💕</h2>";
+  }
+}
+</script>
+</body>
+</html>
